@@ -21,11 +21,11 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Squelch — Out of Band / [Netstalgia] 406",
+  title: "Queercom — Out of Band / [Netstalgia] 406",
   description:
-    "Squelch is a queer collective building radio communication infrastructure below the platform. Out of Band — submission to the [Netstalgia] 406 Not Acceptable open call.",
+    "Queercom is a queer collective building radio communication infrastructure below the platform. Out of Band — submission to the [Netstalgia] 406 Not Acceptable open call.",
   openGraph: {
-    title: "Squelch — Out of Band",
+    title: "Queercom — Out of Band",
     description:
       "HackRF One + Seeed XIAO ESP32-S3 mesh: queer broadcasts Meta cannot moderate, suspend or delete."
   }

@@ -1,5 +1,6 @@
 import About from "@/components/About";
 import Contact from "@/components/Contact";
+import Cyberdeck from "@/components/Cyberdeck";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
@@ -44,6 +45,7 @@ export default function Page() {
       <Marquee items={tickerTop} variant="ink" />
       <Work />
       <Marquee items={tickerMid} variant="accent" reverse />
+      <Cyberdeck />
       <About />
       <Services />
       <Marquee items={tickerLow} variant="paper" />

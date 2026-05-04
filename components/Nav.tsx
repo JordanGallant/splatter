@@ -5,8 +5,9 @@ import { Pixel } from "./Motifs";
 
 const links = [
   { href: "#brief", label: "Brief" },
-  { href: "#background", label: "Background" },
   { href: "#concept", label: "Concept" },
+  { href: "#cyberdeck", label: "Deck" },
+  { href: "#background", label: "Background" },
   { href: "#methods", label: "Methods" },
   { href: "#exhibit", label: "Exhibit" },
   { href: "#contact", label: "Contact" }
@@ -32,7 +33,7 @@ export default function Nav() {
     >
       <a href="#brief" className="flex items-center gap-2">
         <Pixel />
-        <span className="font-mono text-[11px] uppercase tracking-[0.28em]">squelch</span>
+        <span className="font-mono text-[11px] uppercase tracking-[0.28em]">queercom</span>
         <span className="hidden font-mono text-[10px] uppercase tracking-[0.25em] opacity-60 md:inline">
           / out of band / 406
         </span>

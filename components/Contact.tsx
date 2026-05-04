@@ -27,7 +27,7 @@ export default function Contact() {
           Talk to the&nbsp;<span className="accent-underline">collective</span>.
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed opacity-85">
-          Squelch is submitting <em>Out of Band</em> to the [Netstalgia] 406
+          Queercom is submitting <em>Out of Band</em> to the [Netstalgia] 406
           Not Acceptable open call. The application form is the official
           channel. For collaboration, drop-points, hardware help, jamming
           complaints, or press — write directly.
@@ -65,7 +65,7 @@ export default function Contact() {
         </div>
 
         <form
-          action="mailto:hello@squelch.radio"
+          action="mailto:hello@queercom.radio"
           method="POST"
           encType="text/plain"
           className="mt-12 grid gap-3"

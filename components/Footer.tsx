@@ -8,11 +8,11 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <Pixel />
             <span className="font-mono text-[11px] uppercase tracking-[0.28em]">
-              squelch / out of band / 406
+              queercom / out of band / 406
             </span>
           </div>
           <p className="mt-3 max-w-sm text-sm opacity-75">
-            Squelch is a small queer collective building radio
+            Queercom is a small queer collective building radio
             communication infrastructure below the platform. Out of
             Band is its first project, submitted to
             err417.expectation.fail — May 2026.
@@ -28,7 +28,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="mx-auto mt-10 flex max-w-7xl flex-col gap-2 border-t border-cream/15 pt-6 text-[10px] uppercase tracking-[0.22em] opacity-65 md:flex-row md:justify-between">
-        <span>© {new Date().getFullYear()} Squelch · Utrecht / Amsterdam</span>
+        <span>© {new Date().getFullYear()} Queercom · Utrecht / Amsterdam</span>
         <span>Mirrored on the mesh · static · no tracking · 12 KB</span>
       </div>
     </footer>
