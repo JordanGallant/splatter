@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ece8dc;
+  --ink: #0c0c0c;
+  --accent: #2440ff;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  cursor: none;
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    cursor: auto;
+  }
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+@layer components {
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.4 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    opacity: 0.14;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+
+  .ticker-track {
+    display: flex;
+    width: max-content;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-ink/25 bg-cream/60 px-4 py-1.5 text-xs uppercase tracking-[0.18em] backdrop-blur;
+  }
+
+  .accent-underline {
+    background: linear-gradient(transparent 62%, #2440ff 62%, #2440ff 92%, transparent 92%);
+    background-size: 100% 100%;
+    padding: 0 0.05em;
+  }
+
+  .accent-block {
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  .frame {
+    border: 1px solid rgba(12, 12, 12, 0.18);
+    border-radius: 14px;
+  }
+
+  .strike {
+    position: relative;
+    display: inline-block;
+  }
+  .strike::after {
+    content: "";
+    position: absolute;
+    left: -0.05em;
+    right: -0.05em;
+    top: 50%;
+    height: 0.12em;
+    background: var(--accent);
+    transform: translateY(-50%) rotate(-2deg);
+  }
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
